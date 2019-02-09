@@ -1,0 +1,18 @@
+<h1>Canvas</h1>
+
+<h2>General</h2>
+<ul>
+  <li><a href="">new Canvas()</a></li>
+  <li><a href="">update()</a></li>
+  <li><a href="">draw()</a></li>
+  <li><a href="">fill()</a></li>
+  <li><a href="">clear()</a></li>
+</ul>
+
+<h2>Drawing</h2>
+<ul>
+  <li><a href="">setPixel()</a></li>
+  <li><a href="">setPixels()</a></li>
+  <li><a href="">line()</a></li>
+  <li><a href="">rect()</a></li>
+</ul>
