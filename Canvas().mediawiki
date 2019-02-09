@@ -6,11 +6,14 @@ new Canvas(position, dimensions)
 A <a href="Vec2">Vec2</a> type containing the x and y coordinate on the page for the top left corner of the canvas
 
 <h3>dimensions (<a href="Vec2">Vec2</a>)</h3>
-A <a href="Vec2">Vec2</a> type containing the width and height of the canvas
+A <a href="Vec2">Vec2</a> type containing the width and height of the canvas.
+
+<h2>Returns</h2>
+A new <a href="Canvas">canvas</a> object at the specified coordinates with the specified size.
 
 <h2>Example</h2>
 ```js
 let canvas = new Canvas(new Vec2(100, 150), new Vec2(75, 100));
 ```
-Creates a 75 by 100 canvas at (100, 150)
+Creates a 75 by 100 <a href="Canvas">canvas</a> at x=100 and y=150
 
