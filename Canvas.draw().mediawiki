@@ -12,6 +12,7 @@ let canvas = new Canvas(new Vec2(50, 50), new Vec2(100, 200));
 canvas.draw = function() {
   canvas.clear();
   canvas.rect(new Vec2(200, 200), new Vec2(100, 100));
+  canvas.swapBuffers();
 }
 ```
 Draws a <a href="Canvas.rect()">rectangle</a> to the <a href="Canvas">canvas</a> every game tick.
