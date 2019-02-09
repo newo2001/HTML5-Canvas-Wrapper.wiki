@@ -12,4 +12,4 @@ canvas.update();
 This function is passed to setInterval to control the game loop.
 Don't call this function, it is supposed to be used strictly by the API itself as a private method.
 Only call this if you know what you're doing.
-For all other uses, use <a href="Canvas-draw">draw()</a> instead.
+For all other uses, use <a href="Canvas.draw()">draw()</a> instead.
