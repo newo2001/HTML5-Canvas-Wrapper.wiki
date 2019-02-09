@@ -11,6 +11,9 @@ A float (or int) value to represent the length of the vector's z-component.
 <h3>w (float)</h3>
 A float (or int) value to represent the length of the vector's w-component.
 
+<h2>Returns</h2>
+A new <a href="Vec4">Vec4</a> type with the specified lengths.
+
 <h2>Example</h2>
 ```js
 let vec = new Vec4(1.5, 5, 3.25, 8);
@@ -20,7 +23,6 @@ and the w-component is 8.0 long.
 
 <h2>Notes</h2>
 <ul>
-  <li>The Vec4 type is commonly used as parameter for other functions to represent colors with an alpha value
-      where the components (x, y, z, w) represent the (r, g, b, a) components for the color respectively.</li>
+  <li>This is the constructor for the <a href="Vec4">Vec4</a> type</li>
 </ul>
 
