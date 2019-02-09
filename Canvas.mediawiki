@@ -1,18 +1,16 @@
-<h1>Canvas</h1>
-
 <h2>General</h2>
 <ul>
-  <li><a href="">new Canvas()</a></li>
-  <li><a href="">update()</a></li>
-  <li><a href="">draw()</a></li>
-  <li><a href="">fill()</a></li>
-  <li><a href="">clear()</a></li>
+  <li><a href="Canvas_contructor">new Canvas()</a></li>
+  <li><a href="Canvas_update">update()</a></li>
+  <li><a href="Canvas_draw">draw()</a></li>
+  <li><a href="Canvas_fill">fill()</a></li>
+  <li><a href="Canvas_clear">clear()</a></li>
 </ul>
 
 <h2>Drawing</h2>
 <ul>
-  <li><a href="">setPixel()</a></li>
-  <li><a href="">setPixels()</a></li>
-  <li><a href="">line()</a></li>
-  <li><a href="">rect()</a></li>
+  <li><a href="Canvas_setPixel">setPixel()</a></li>
+  <li><a href="Canvas_setPixels">setPixels()</a></li>
+  <li><a href="Canvas_line">line()</a></li>
+  <li><a href="Canvas_rect">rect()</a></li>
 </ul>
