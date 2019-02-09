@@ -1,0 +1,28 @@
+<h2>Syntax</h2>
+```js
+canvas.draw();
+```
+<h3>canvas (<a href="Canvas">Canvas</a>)</h3>
+The instance of the <a href="Canvas">Canvas</a> class to draw.
+
+<h2>Example</h2>
+```js
+let canvas = new Canvas(new Vec2(50, 50), new Vec2(100, 200));
+
+canvas.draw = function() {
+  canvas.clear();
+  canvas.rect(new Vec2(200, 200), new Vec2(100, 100));
+}
+```
+Draws a <a href="Canvas-rect">rectangle</a> to the <a href="Canvas">canvas</a> every game tick.
+
+<h2>Notes</h2>
+<ul>
+  <li>
+    This function should not be called.
+    Instead, you should override this function and add you own implentation.
+    This is the function where you place all of your code that you want to be ran every game tick.
+    This function is then called by the API when a new gametick is processed.
+  </li>
+</ul>
+
