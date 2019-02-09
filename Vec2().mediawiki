@@ -13,8 +13,11 @@ let vec = new Vec2(1.5, 5);
 ```
 Creates a Vector of which the x-component is 1.5 long and the y-component is 5.0 long.
 
+<h2>Returns</h2>
+A new <a href="Vec2">Vec2</a> with the specified lengths.
+
 <h2>Notes</h2>
 <ul>
-  <li>The Vec2 type is commonly used as parameter for other functions to represent coordinates or dimensions.</li>
+  <li>This is the constructor for the <a href="Vec2">Vec2</a> type.</li>
 </ul>
 
