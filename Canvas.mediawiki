@@ -1,6 +1,6 @@
 <h2>General</h2>
 <ul>
-  <li><a href="Canvas-contructor">new Canvas()</a></li>
+  <li><a href="Canvas-constructor">new Canvas()</a></li>
   <li><a href="Canvas-update">update()</a></li>
   <li><a href="Canvas-draw">draw()</a></li>
   <li><a href="Canvas-fill">fill()</a></li>
