@@ -14,7 +14,7 @@ canvas.draw = function() {
   canvas.rect(new Vec2(200, 200), new Vec2(100, 100));
 }
 ```
-Draws a <a href="Canvas-rect">rectangle</a> to the <a href="Canvas">canvas</a> every game tick.
+Draws a <a href="Canvas.rect()">rectangle</a> to the <a href="Canvas">canvas</a> every game tick.
 
 <h2>Notes</h2>
 <ul>
