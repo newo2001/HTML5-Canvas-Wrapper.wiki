@@ -1,15 +1,18 @@
 <h2>Syntax</h2>
 ```js
-new Vec4(x, y, z, w)
+new Vec4(x, [y, z, w])
 ```
 <h3>x (float)</h3>
 A float (or int) value to represent the length of the vector's x-component.
-<h3>y (float)</h3>
-A float (or int) value to represent the length of the vector's y-component.
-<h3>z (float)</h3>
-A float (or int) value to represent the length of the vector's z-component.
-<h3>w (float)</h3>
-A float (or int) value to represent the length of the vector's w-component.
+<h3>y (float) <i>[optional]</i></h3>
+A float (or int) value to represent the length of the vector's y-component.<br>
+If y is not set it will be initialized with the value of the vector's x-component.
+<h3>z (float) <i>[optional]</i></h3>
+A float (or int) value to represent the length of the vector's z-component.<br>
+If z is not set it will be initialized with the value of the vector's y-component.
+<h3>w (float) <i>[optional]</i></h3>
+A float (or int) value to represent the length of the vector's w-component.<br>
+If w is not set it will be initialized with the value of the vector's z-component.
 
 <h2>Returns</h2>
 A new <a href="Vec4">Vec4</a> type with the specified lengths.
