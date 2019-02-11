@@ -1,9 +1,12 @@
+<h2>Description</h2>
+Performs the user-defined part of the <a href="Canvas">canvas</a>' <a href="Canvas.update()">update</a> routine.
+
 <h2>Syntax</h2>
 ```js
 canvas.draw();
 ```
 <h3>canvas (<a href="Canvas">Canvas</a>)</h3>
-The instance of the <a href="Canvas">Canvas</a> class to draw.
+The instance of the <a href="Canvas">canvas</a> class to draw.
 
 <h2>Example</h2>
 ```js
