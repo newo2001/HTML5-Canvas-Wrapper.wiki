@@ -1,5 +1,5 @@
 <h2>Description</h2>
-Prepared the <a href="Canvas">canvas</a> for a new <a href="Canvas.draw">draw</a> call.
+Prepared the <a href="Canvas">canvas</a> for a new <a href="Canvas.draw()">draw</a> call.
 
 <h2>Syntax</h2>
 ```js
