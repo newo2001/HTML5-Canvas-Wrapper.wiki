@@ -1,0 +1,32 @@
+<h2>Description</h2>
+Changes the color that the <a href="Canvas">canvas</a> will use for future drawing operations.
+
+<h2>Syntax</h2>
+```js
+canvas.fill(color);
+```
+<h3>canvas (<a href="Canvas">Canvas</a>)</h3>
+The instance of the <a href="Canvas">Canvas</a> class to be affected.
+
+<h3>color (<a href="Vec4">Vec4</a>, <a href="Vec3">Vec3</a>)</h3>
+The color to use for future drawing operations represented as a <a href="Vec4">Vec4</a> where the vector's (x, y, z, w) 
+components are the color's (r, g, b, a) values respectively.<br>
+A <a href="Vec3">Vec3</a> can also be used, this is then casted to a <a href="Vec4">Vec4</a> with a default w-value of 255
+making it completely opaque.
+
+<h2>Example</h2>
+```js
+let canvas = new Canvas(new Vec2(50, 50), new Vec2(100, 200));
+
+canvas.fill(new Vec3(255, 0, 0));
+```
+Will make future drawing operations use the color red.
+
+<h2>Notes</h2>
+<ul>
+  <li>
+    This function updates the <a href="canvas.color">color</a> field of the canvas.<br>
+    If you know what you're doing you can also update the <a href="canvas.color">color</a> field manually.
+  </li>
+</ul>
+
