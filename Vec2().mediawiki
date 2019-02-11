@@ -1,3 +1,6 @@
+<h2>Description</h2>
+Creates a <a href="Vec2">Vec2</a> object.
+
 <h2>Syntax</h2>
 ```js
 new Vec2(x, [y])
