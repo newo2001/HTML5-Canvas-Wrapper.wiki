@@ -4,7 +4,7 @@ new Vec2(x, [y])
 ```
 <h3>x (float)</h3>
 A float (or int) value to represent the length of the vector's x-component.
-<h3>y (float) <i>[optional</i></h3>
+<h3>y (float) <i>[optional]</i></h3>
 A float (or int) value to represent the length of the vector's y-component.
 If y is not set it will be initialized with the value of the vector's x-component.
 
