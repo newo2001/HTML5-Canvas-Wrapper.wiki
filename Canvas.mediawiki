@@ -2,6 +2,7 @@
 <ul>
   <li><a href="Canvas()">Constructor</a></li>
   <li><a href="Canvas.update()">update()</a></li>
+  <li><a href="Canvas.setFPS()">setFPS()</a></li>
   <li><a href="Canvas.draw()">draw()</a></li>
   <li><a href="Canvas.fill()">fill()</a></li>
   <li><a href="Canvas.clear()">clear()</a></li>
@@ -18,5 +19,8 @@
 <h2>Fields</h2>
 <ul>
   <li><a href="Canvas.color">color</a></li>
+  <li><a href="Canvas.fps">fps</a></li>
+  <li><a href="Canvas.size">size</a></li>
+  <li><a href="Canvas.pos">pos</a></li>
   <li><a href="Canvas.intervalId">intervalId</a></li>
 </ul>
