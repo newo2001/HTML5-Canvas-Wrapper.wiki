@@ -1,0 +1,11 @@
+<h2>Datatype</h2>
+Int
+
+<h2>Description</h2>
+The id returned by the call to window.setInterval() for the main game loop. This value is later used by <a href="Canvas.setFPS()">setFPS()</a> in a call to window.clearInterval() when updating the game's tickrate, in order to cancel the old loop and prevent two game loops running at once.
+
+<h2>Notes</h2>
+<ul>
+  <li>There is really no reason to use this value, it is better to stay away from it.</li>
+</ul>
+
