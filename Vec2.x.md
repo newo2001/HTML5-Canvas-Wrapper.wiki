@@ -1,4 +1,6 @@
+<h2>Datatype</h2>
+Float
+
 <h2>Description</h2>
-x (float)<br>
-The value of the x-component of the vector.
+The value of the vector's x-component.
 
