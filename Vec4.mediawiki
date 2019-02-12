@@ -6,8 +6,9 @@
 <h2>Fields</h2>
 <ul>
   <li><a href="Vec4.x">x</a></li>
-<li><a href="Vec4.x">x</a></li>
-<li><a href="Vec4.x">x</a></li>
+  <li><a href="Vec4.y">y</a></li>
+  <li><a href="Vec4.z">z</a></li>
+  <li><a href="Vec4.w">w</a></li>
 </ul>
 
 <h2>Notes</h2>
