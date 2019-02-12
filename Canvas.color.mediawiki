@@ -1,0 +1,12 @@
+<h2>Datatype</h2>
+<a href="Vec4">Vec4</a>
+
+<h2>Description</h2>
+The color to use for future drawing operations on the <a href="Canvas">canvas</a>.
+
+<h2>Notes</h2>
+<ul>
+  <li>The (x, y, z, w) components of the vector represent the (r, g, b, a) components of the color respectively.</li>
+  <li>Only use this field if you know what you're doing, otherwise use <a href="Canvas.fill()">fill()</a> instead.</li>
+</ul>
+
